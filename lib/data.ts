@@ -370,6 +370,13 @@ export const certifications: Certification[] = [
   image: "/certificates/Screenshot 2026-08-26 005558.png",
   verifyUrl: "https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_fsT23iLenJz5TB2kC_1785161815537_completion_certificate.pdf",
 },
+  {
+    title: "AI Fluency: Framework and Foundations",
+    issuer: "Anthropic (Claude Academy)",
+    date: "December 22, 2026",
+    image: "/certificates/AI Fluency Framework and Foundations.png",
+    verifyUrl: "https://academy.claude.com/verify/43f20eb98932d0eda18e147d453f35a2",
+},
 {
   title: "Exploring Cloud Computing",
   issuer: "IBM SkillBuild",
