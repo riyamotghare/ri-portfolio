@@ -374,7 +374,7 @@ export const certifications: Certification[] = [
     title: "AI Fluency: Framework and Foundations",
     issuer: "Anthropic (Claude Academy)",
     date: "December 22, 2026",
-    image: "/certificates/AI Fluency Framework and Foundations.png",
+    image: "/certificates/AI Fluency Framework and Foundations.pdf",
     verifyUrl: "https://academy.claude.com/verify/43f20eb98932d0eda18e147d453f35a2",
 },
 {
