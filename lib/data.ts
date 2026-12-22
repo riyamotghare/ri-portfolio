@@ -192,36 +192,7 @@ export const projects: Project[] = [
     featured: true,
   },
 
-    {
-    slug: "it-support-system-health",
-    title: "IT Support & System Health Monitoring Tool",
-    description:
-      "A Streamlit-based IT support application for monitoring system resources, performing basic network diagnostics, and managing support tickets through a persistent SQLite database.",
-    problem:
-      "IT support teams need a simple way to monitor system health, identify resource usage issues, perform basic connectivity checks, and track technical support requests.",
-    approach: [
-      "Built a Streamlit dashboard to display CPU, RAM, disk usage, and system information using psutil",
-      "Implemented configurable resource thresholds to identify high system resource usage and display warnings",
-      "Integrated basic network diagnostics using the system ping command, with input validation and handling for unavailable ping utilities",
-      "Developed a support ticket management module to create, filter, and update tickets with priority and status information",
-      "Used SQLite with parameterized queries to store and manage support tickets persistently",
-      "Tested system monitoring, threshold warnings, ticket creation, status updates, filtering, and database persistence",
-    ],
-    stack: [
-      "Python",
-      "Streamlit",
-      "psutil",
-      "SQLite",
-      "System Monitoring",
-      "Basic Networking",
-    ],
-    outcome:
-      "Developed an interactive IT support dashboard combining system health monitoring, basic network diagnostics, and persistent support ticket management.",
-    githubUrl:
-      "https://github.com/riyamotghare/System-Heath-Monitoring-tool",
-    fileUrl: "https://system-heath-monitoring-tool-mks9u7fstaljmgwrhp4wkr.streamlit.app/",
-    fileLabel: "Live App",  
-  },
+
   {
     slug: "sms-spam-classifier",
     title: "SMS Spam Classifier with Generative Augmentation",
